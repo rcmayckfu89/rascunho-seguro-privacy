@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Politica de Privacidade da extensao Rascunho Seguro para Microsoft Edge.">
+  <title>Politica de Privacidade - Rascunho Seguro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Rascunho Seguro</p>
+      <h1>Politica de Privacidade</h1>
+      <p class="lead">Esta politica descreve como a extensao Rascunho Seguro processa e armazena localmente rascunhos temporarios no navegador.</p>
+    </div>
+  </header>
+
+  <main class="wrap content">
+    <section>
+      <h2>1. Identificacao do produto</h2>
+      <p>O Rascunho Seguro e uma extensao de navegador para Microsoft Edge criada para auxiliar na recuperacao temporaria de textos digitados em campos do SISPEC, no dominio configurado da extensao.</p>
+    </section>
+
+    <section>
+      <h2>2. Finalidade da extensao</h2>
+      <p>A finalidade unica da extensao e salvar temporariamente, no proprio navegador, rascunhos de campos editaveis para reduzir perda de texto em caso de queda, recarregamento da pagina ou fechamento acidental antes da conclusao do atendimento.</p>
+    </section>
+
+    <section>
+      <h2>3. Dados processados</h2>
+      <p>A extensao pode processar o conteudo digitado em campos de formulario, areas de texto, seletores e campos editaveis suportados na pagina do SISPEC. Tambem utiliza identificadores tecnicos da pagina, do usuario, do paciente, do contexto e do campo para associar o rascunho correto ao contexto correto.</p>
+      <p>Quando identificadores tecnicos como usuario, paciente ou atendimento sao encontrados, a extensao armazena valores derivados por hash simples para separar contextos e evitar mistura de rascunhos entre pacientes. Esses hashes sao usados para funcionamento local da recuperacao e nao sao enviados ao desenvolvedor.</p>
+    </section>
+
+    <section>
+      <h2>4. Conteudo de formularios</h2>
+      <p>O conteudo de formularios e processado somente para criar um rascunho temporario recuperavel. Esse conteudo pode incluir texto livre digitado pelo usuario, valores de campos de texto, selecoes e conteudo de editores ricos quando presentes.</p>
+      <p>A extensao nao envia os rascunhos ao SISPEC. A recuperacao ocorre quando o usuario decide reaplicar localmente um rascunho no campo correspondente.</p>
+    </section>
+
+    <section>
+      <h2>5. Informacoes de saude</h2>
+      <p>O Rascunho Seguro pode processar temporariamente conteudo digitado em campos clinicos do SISPEC, o que pode incluir informacoes de saude.</p>
+      <p>Esses dados permanecem no navegador, nao sao enviados ao desenvolvedor, nao sao enviados a servidores externos pela extensao, sao utilizados apenas para recuperacao temporaria do rascunho e expiram em ate 4 horas ou podem ser apagados manualmente.</p>
+    </section>
+
+    <section>
+      <h2>6. Dados que nao sao coletados</h2>
+      <p>A extensao foi configurada para ignorar campos sensiveis de autenticacao e credenciais, incluindo campos de senha, campos ocultos, tokens, autenticacao, cookies, CPF, cartao e termos semelhantes detectados em nome, id ou autocomplete do campo.</p>
+      <p>A extensao nao coleta localizacao, dados financeiros, historico geral de navegacao, cookies, credenciais, senhas, CPF, CNS ou conteudo de comunicacoes pessoais fora da finalidade de rascunho temporario no SISPEC.</p>
+    </section>
+
+    <section>
+      <h2>7. Onde os dados ficam armazenados</h2>
+      <p>Os rascunhos temporarios sao armazenados localmente no IndexedDB do navegador, em banco usado pela extensao para rascunhos. O conteudo clinico temporario fica somente nesse armazenamento local do navegador.</p>
+      <p>Os dados de licenca ficam em banco IndexedDB separado, usado apenas para validacao local da licenca.</p>
+    </section>
+
+    <section>
+      <h2>8. Retencao de 4 horas</h2>
+      <p>Cada rascunho temporario recebe prazo de expiracao de ate 4 horas. Rascunhos expirados deixam de ser considerados para recuperacao e podem ser removidos pelas rotinas de limpeza da extensao.</p>
+    </section>
+
+    <section>
+      <h2>9. Exclusao manual</h2>
+      <p>O usuario pode apagar rascunhos temporarios pela interface da extensao, usando a opcao de limpar temporarios do site. Tambem pode descartar um rascunho especifico pela interface de recuperacao exibida proxima ao campo, quando disponivel.</p>
+      <p>Como os dados ficam no armazenamento local do navegador, o usuario tambem pode remove-los ao apagar dados do site ou remover a extensao do navegador.</p>
+    </section>
+
+    <section>
+      <h2>10. Ausencia de transmissao ao desenvolvedor</h2>
+      <p>A extensao nao transmite rascunhos, conteudo clinico, identificadores tecnicos, dados de licenca ou diagnosticos ao desenvolvedor. A extensao nao possui chamadas externas, telemetria ou analytics em seu codigo de runtime.</p>
+    </section>
+
+    <section>
+      <h2>11. Ausencia de venda ou compartilhamento</h2>
+      <p>Os dados processados pela extensao nao sao vendidos, alugados, compartilhados com terceiros ou usados para publicidade, perfilamento, marketing, analytics ou qualquer finalidade secundaria.</p>
+    </section>
+
+    <section>
+      <h2>12. Ausencia de analytics e telemetria</h2>
+      <p>A extensao nao inclui Google Analytics, pixels, rastreadores, SDKs externos, scripts remotos ou telemetria de uso enviada pela extensao.</p>
+    </section>
+
+    <section>
+      <h2>13. Licenciamento local</h2>
+      <p>O sistema de licenca utiliza um installationId aleatorio, licenseId, datas de emissao e expiracao, versao da licenca e assinatura criptografica. A licenca e validada localmente no navegador com chave publica embutida no codigo de runtime.</p>
+      <p>A licenca nao utiliza dados clinicos, nome do paciente, CPF, CNS ou conteudo do rascunho.</p>
+    </section>
+
+    <section>
+      <h2>14. Installation ID</h2>
+      <p>O installationId e gerado aleatoriamente no navegador para identificar tecnicamente aquela instalacao da extensao durante a validacao local da licenca. Ele nao e criado a partir de dados clinicos, dados de paciente ou conteudo de formularios.</p>
+    </section>
+
+    <section>
+      <h2>15. Seguranca</h2>
+      <p>A extensao limita sua execucao ao dominio configurado no manifesto, usa permissoes minimas declaradas e armazena os dados no ambiente local do navegador. Campos reconhecidos como senha, token, autenticacao, cookie, CPF, cartao ou credencial sao excluidos da captura.</p>
+      <p>Por se tratar de armazenamento local, a protecao tambem depende da seguranca do dispositivo, do perfil do navegador e das politicas de acesso do ambiente em que o usuario trabalha.</p>
+    </section>
+
+    <section>
+      <h2>16. Controle do usuario</h2>
+      <p>O usuario controla a instalacao e remocao da extensao, pode limpar rascunhos temporarios pela interface da extensao e pode remover os dados locais pelo proprio navegador. A extensao nao cria conta, nao exige login proprio e nao sincroniza rascunhos com servidor do desenvolvedor.</p>
+    </section>
+
+    <section>
+      <h2>17. Relacao com o SISPEC</h2>
+      <p>O Rascunho Seguro nao controla o que o proprio SISPEC transmite aos servidores dele. A extensao nao envia os rascunhos ao SISPEC; ela apenas pode reaplicar localmente um rascunho no campo correspondente quando o usuario escolhe recuperar o conteudo.</p>
+      <p>O comportamento de rede, processamento e armazenamento do SISPEC e responsabilidade do proprio sistema SISPEC e de seus operadores.</p>
+    </section>
+
+    <section>
+      <h2>18. Alteracoes futuras da politica</h2>
+      <p>Esta politica podera ser atualizada se a extensao mudar seu comportamento de dados, permissoes, finalidade, forma de armazenamento ou licenciamento. Alteracoes relevantes devem permanecer consistentes com o comportamento real da extensao publicada.</p>
+    </section>
+
+    <section>
+      <h2>19. Contato de suporte</h2>
+      <p>Para suporte sobre o Rascunho Seguro, entre em contato pelo telefone: <strong>(79) 99951-5347</strong>.</p>
+    </section>
+
+    <section>
+      <h2>20. Data da ultima atualizacao</h2>
+      <p>25 de agosto de 2026.</p>
+    </section>
+  </main>
+</body>
+</html>
